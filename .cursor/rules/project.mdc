@@ -1,0 +1,10 @@
+---
+description: Project conventions and structure
+alwaysApply: true
+---
+
+# Project Rules
+
+- Follow the structure defined in `docs/PRD.md`, `docs/ARCHITECTURE.md`, and `docs/TASKS.md`.
+- Prefer incremental development over large changes.
+- Update docs when architecture or scope changes.

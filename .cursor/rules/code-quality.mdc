@@ -1,0 +1,10 @@
+---
+description: Code quality and style standards
+alwaysApply: true
+---
+
+# Code Quality
+
+- Prefer simple, readable implementations.
+- Avoid unnecessary abstractions.
+- Use clear naming and minimal complexity.
